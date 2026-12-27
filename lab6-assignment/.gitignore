@@ -1,0 +1,19 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Log files
+*.log
+
+# Generated runtime databases and data
+*.db
+outbox.txt
+timetable.json
+*-backup.*
+
+# Python virtual environments
+.venv/
+venv/
+
+# Temporary files
+*.tmp
