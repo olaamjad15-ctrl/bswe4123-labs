@@ -1,0 +1,15 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+*.db
+*.db-shm
+*.db-wal
+outbox.txt
+outbox-backup.txt
+timetable.json
+timetable-backup.json
